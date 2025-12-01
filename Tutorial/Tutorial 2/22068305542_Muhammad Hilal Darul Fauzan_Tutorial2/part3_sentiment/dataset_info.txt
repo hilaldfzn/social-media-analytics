@@ -1,0 +1,31 @@
+Dataset: IMDb Dataset of 50K Movie Reviews
+
+Sumber: https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews
+
+Jumlah Total Data: 50,000 reviews
+
+Jumlah Kelas:
+2 kelas (Binary Classification)
+- Positive (25,000 reviews)
+- Negative (25,000 reviews)
+
+Deskripsi Dataset:
+Dataset ini berisi 50,000 review film dari IMDb (Internet Movie Database).
+Dataset ini sangat populer untuk task sentiment analysis dan text classification.
+
+Karakteristik:
+- Setiap review ditulis dalam bahasa Inggris
+- Dataset sudah seimbang (balanced): 50% positive, 50% negative
+- Review berasal dari berbagai genre film
+- Panjang review bervariasi dari pendek hingga sangat panjang
+- Data sudah bersih dan terstruktur dalam format CSV
+
+Kolom dalam Dataset:
+1. review: Teks review film dari user IMDb
+2. sentiment: Label sentimen (positive/negative)
+
+Dataset ini dipilih karena:
+- Ukuran yang cukup besar (50K samples) untuk training yang robust
+- Balanced dataset menghindari bias klasifikasi
+- Widely used benchmark untuk sentiment analysis
+- Teks yang natural dan beragam dari user real

@@ -1,0 +1,69 @@
+Dataset: AG News Classification Dataset
+
+Sumber: Kaggle - https://www.kaggle.com/datasets/amananandrai/ag-news-classification-dataset
+
+Original Paper: "Character-level Convolutional Networks for Text Classification" by Zhang et al. (2015) https://arxiv.org/abs/1509.01626
+
+Deskripsi Dataset:
+AG News adalah dataset untuk klasifikasi topik berita ke dalam 4 kategori utama.
+Dataset ini dikumpulkan dari lebih dari 2000 sumber berita oleh ComeToMyHead dalam
+penelitian akademik. AG (Academic Ground) adalah mesin pencari berita yang dibuat oleh 
+ComeToMyHead pada tahun 2004.
+
+Dataset berisi:
+• News articles dari berbagai sumber
+• Setiap artikel memiliki judul (title) dan deskripsi (description)
+• Artikel dikategorikan ke dalam 4 topik utama
+
+Statistik Dataset:
+• Total Training Samples: 120,000
+• Total Testing Samples: 7,600
+• Number of Classes: 4
+• Features per Sample: 2 (Title, Description)
+• Language: English
+
+Distribusi Kelas (Training Set):
+World: 30,000 samples (25%)
+Sports: 30,000 samples (25%)
+Business: 30,000 samples (25%)
+Sci/Tech: 30,000 samples (25%)
+
+Classes:
+1. World (Class 1)
+   - International news
+   - Politics
+   - Global events
+   - Diplomacy
+
+2. Sports (Class 2)
+   - Sports news
+   - Games and matches
+   - Athletes and teams
+   - Sports events
+
+3. Business (Class 3)
+   - Business news
+   - Economy
+   - Finance
+   - Stock market
+   - Companies
+
+4. Sci/Tech (Class 4)
+   - Science news
+   - Technology
+   - Innovations
+   - Research
+   - Tech companies
+
+Berkas Dataset:
+1. train.csv - Training set (120,000 samples)
+   Format: class_index, title, description
+   
+2. test.csv - Testing set (7,600 samples)
+   Format: class_index, title, description
+
+Citation:
+If you use this dataset, please cite:
+Xiang Zhang, Junbo Zhao, and Yann LeCun. 
+"Character-level Convolutional Networks for Text Classification." 
+Advances in Neural Information Processing Systems 28 (NIPS 2015)

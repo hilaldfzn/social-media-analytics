@@ -1,0 +1,5 @@
+model_name,accuracy,precision,recall,f1_score,approach
+Naive Bayes (TF-IDF),0.8629,0.84954729339241,0.882,0.865469531939947,Traditional ML
+Logistic Regression (TF-IDF),0.8897,0.8837896395509159,0.8974,0.8905428202838146,Traditional ML
+Naive Bayes (Count),0.8561,0.8516689709658305,0.8624,0.8570008943654973,Traditional ML
+Logistic Regression (Count),0.8706,0.8646202282565919,0.8788,0.871652449910732,Traditional ML

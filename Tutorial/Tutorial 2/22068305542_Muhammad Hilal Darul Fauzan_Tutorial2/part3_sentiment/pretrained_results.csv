@@ -1,0 +1,2 @@
+model_name,accuracy,precision,recall,f1_score,approach
+DistilBERT,0.8312,0.8520408163265306,0.8016,0.8260511129431163,Pretrained Model
